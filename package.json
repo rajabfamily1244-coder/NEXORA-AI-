@@ -1,0 +1,8 @@
+{
+  "name": "nexora-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NEXORA AI professional website starter",
+  "scripts": { "start": "node server.js", "dev": "node server.js" },
+  "dependencies": { "express": "^4.21.2", "dotenv": "^16.4.7" }
+}
